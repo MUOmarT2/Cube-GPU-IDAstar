@@ -1,0 +1,14 @@
+# build output and generated lookup tables (rebuild on each machine)
+build/
+tables/
+*.pdb
+*.o
+
+# local build of the naive solver
+cube_old
+
+# editor / OS / tool files
+.DS_Store
+.vscode/
+.idea/
+.claude/

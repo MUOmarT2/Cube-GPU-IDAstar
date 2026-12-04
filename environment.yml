@@ -1,0 +1,18 @@
+# Build environment for CubeGPU (Linux, NVIDIA GPU).
+#   conda env create -f environment.yml
+#   conda activate cubegpu
+#
+# Only the NVIDIA driver comes from the system; compiler, CMake and the CUDA toolkit come from here.
+# CUDA 12.8 is needed for RTX 50-series (Blackwell) cards and needs driver >= 570.
+# On an older driver, lower cuda-version (for example 12.4) to one your driver supports
+# (`nvidia-smi` shows it top right).
+name: cubegpu
+channels:
+  - conda-forge
+dependencies:
+  - cuda-version=12.8
+  - cuda-nvcc
+  - cuda-cudart-dev
+  - cxx-compiler
+  - cmake>=3.24
+  - make
